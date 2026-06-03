@@ -1,0 +1,7 @@
+﻿*.freezed.dart
+*.g.dart
+build/
+.dart_tool/
+.packages
+*.lock
+coverage/
