@@ -1,5 +1,5 @@
 ﻿import 'package:flutter_test/flutter_test.dart';
-import 'package:indoor_cycling_app/domain/models/cycling_metrics.dart';
+import 'package:incyca/domain/models/cycling_metrics.dart';
 
 void main() {
   group('CyclingMetrics', () {
